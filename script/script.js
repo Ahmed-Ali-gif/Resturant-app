@@ -24,7 +24,7 @@ topRecommendations.forEach((currElem) => {
   let crdsContainer = document.createElement("div");
   crdsContainer.innerHTML = `
         <div class="card">
-          <img class="card-img" src="./assets/${currElem.img}" alt="" />
+          <img class="card-img" loading="lazy" src="./assets/${currElem.img}" alt="" />
           <div class="text-box">
             <h2 class="card-heading">${currElem.name}</h2>
             <p class="card-para">${currElem.Description}</p>

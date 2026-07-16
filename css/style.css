@@ -81,7 +81,7 @@ button:hover{
 .container {
   height: 100dvh;
   width: 100%;
-  background-image: url("/Resturant-app/assets/image.png");
+  background-image: url("/Resturant-app/assets/bg.jpeg");
 }
 .header {
   display: flex;
@@ -253,4 +253,43 @@ button:hover{
   -moz-transition: all .3s linear;
   -ms-transition: all .3s linear;
   -o-transition: all .3s linear;
+}
+.story-box{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-5xl);
+  padding: var(--space-2xl) var(--space-5xl);
+}
+.story-box--chef-img{
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  -webkit-border-radius: var(--radius-lg);
+  -moz-border-radius: var(--radius-lg);
+  -ms-border-radius: var(--radius-lg);
+  -o-border-radius: var(--radius-lg);
+}
+.story-heading {
+  font-family: var(--font-playfair);
+  width: clamp(60%, 5vw, 60%);
+  font-size: clamp(var(--fs-xl), 5vw, var(--fs-2xl));
+  text-transform: capitalize;
+  line-height: var(--lh-Headings);
+  padding: var(--space-md) 0px;
+  .heading-clr {
+    color: var(--brown-clr);
+  }
+}
+.story-para {
+  font-size: clamp(var(--fs-lg), 4vw, var(--fs-2xl));
+  line-height: 1.4;
+  word-spacing: var(--space-xs);
+  padding: var(--space-sm) 0px;
+}
+.story-btn{
+  background-color: var(--brown-clr);
+  color: var(--primary-clr);
+  font-weight: var(--fw-SemiBold);
+margin: var(--space-xl) 0px;
 }
