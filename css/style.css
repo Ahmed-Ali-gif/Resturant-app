@@ -16,6 +16,13 @@ body {
 
 /* root variables */
 :root {
+  --primary-clr: #0d0d0d;
+  --white--clr: #f5f5f5f5;
+  --secondary-clr: #1c1c1c;
+  --gold-clr: #d4af37;
+  --brown-clr: #a67c52;
+
+  --fs-4xl: 7rem;
   --fs-3xl: 4.5rem;
   --fs-2xl: 3rem;
   --fs-xl: 2.25rem;
@@ -51,4 +58,127 @@ body {
   --lh-Buttons: 1;
 
   --font-playfair: "Playfair Display", serif;
+}
+/* frequently applying css */
+button{
+  cursor: pointer;
+  transition: all .3s linear;
+  -webkit-transition: all .3s linear;
+  -moz-transition: all .3s linear;
+  -ms-transition: all .3s linear;
+  -o-transition: all .3s linear;
+}
+button:hover{
+ transform: scale(1.1);
+ -webkit-transform: scale(1.1);
+ -moz-transform: scale(1.1);
+ -ms-transform: scale(1.1);
+ -o-transform: scale(1.1);
+}
+/* Main work */
+
+/* Header-- section */
+.container {
+  height: 100dvh;
+  width: 100%;
+  background-image: url("/Resturant-app/assets/image.png");
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--primary-clr);
+  color: var(--white--clr);
+  padding: 0px var(--space-3xl);
+  height: 65px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+.logo-img {
+  width: 90px;
+  display: block;
+  height: auto;
+}
+.logo-text {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-SemiBold);
+  font-family: var(--font-playfair);
+}
+.list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+  list-style-type: none;
+}
+.list a {
+  font-family: var(--font-playfair);
+  text-decoration: none;
+  color: var(--white--clr);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-SemiBold);
+}
+.CTA-btn {
+  padding: var(--space-md) var(--space-md);
+  border: none;
+  background-color: var(--gold-clr);
+  font-size: var(--fs-lg);
+  color: var(--white--clr);
+  border-radius: var(--radius-lg);
+  -webkit-border-radius: var(--radius-lg);
+  -moz-border-radius: var(--radius-lg);
+  -ms-border-radius: var(--radius-lg);
+  -o-border-radius: var(--radius-lg);
+}
+/* hero-- section */
+.badge{
+  font-size: var(--space-lg);
+  color: var(--brown-clr);
+}
+.hero-section {
+  color: var(--white--clr);
+  flex-direction: column;
+  height: 45rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-left: var(--space-5xl);
+}
+.hero-section .heading {
+  font-family: var(--font-playfair);
+  width: clamp(40%, 5vw, 90%);
+  font-size: clamp(var(--fs-2xl), 5vw, var(--fs-4xl));
+  text-transform: capitalize;
+  line-height: var(--lh-Headings);
+  padding: var(--space-md) 0px;
+  .heading-clr {
+    color: var(--brown-clr);
+  }
+}
+.para {
+  width: clamp(60%, 5vw, 70%);
+  font-size: clamp(var(--fs-lg), 4vw, var(--fs-2xl));
+  line-height: var(--lh-Paragraphs);
+  word-spacing: var(--space-xs);
+  padding: var(--space-sm) 0px;
+}
+.btn-box {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  margin-top: var(--space-xs);
+}
+.menu-btn {
+  padding: var(--space-md) var(--space-md);
+  background-color: transparent;
+  border: 1px solid var(--brown-clr);
+  font-size: var(--fs-lg);
+  color: var(--white--clr);
+  border-radius: var(--radius-lg);
+  -webkit-border-radius: var(--radius-lg);
+  -moz-border-radius: var(--radius-lg);
+  -ms-border-radius: var(--radius-lg);
+  -o-border-radius: var(--radius-lg);
 }
