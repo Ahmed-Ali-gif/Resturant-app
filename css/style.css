@@ -1,0 +1,54 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  .poppins-text {
+    font-family: "Poppins", serif;
+  }
+}
+
+/* root variables */
+:root {
+  --fs-3xl: 4.5rem;
+  --fs-2xl: 3rem;
+  --fs-xl: 2.25rem;
+  --fs-lg: 1.75rem;
+  --fs-sm: 1.5rem;
+  --fs-xs: 1.25rem;
+  --fs-caption: 0.75rem;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 8rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 999rem;
+
+  --fw-Light: 300;
+  --fw-Regular: 400;
+  --fw-Medium: 500;
+  --fw-SemiBold: 600;
+  --fw-Bold: 700;
+
+  --lh-Headings: 1.1–1.2;
+  --lh-Paragraphs: 1.6;
+  --lh-Buttons: 1;
+
+  --font-playfair: "Playfair Display", serif;
+}
