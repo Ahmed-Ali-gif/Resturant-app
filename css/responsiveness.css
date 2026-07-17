@@ -1,0 +1,24 @@
+@media (max-width: 800px) {
+  .list {
+    display: none;
+  }
+  .footer-box {
+    gap: 40px;
+  }
+}
+@media (max-width: 1200px) {
+  .cards {
+    flex-wrap: wrap;
+  }
+  .container {
+    background-position: center;
+  }
+  .story-box {
+    flex-direction: column-reverse;
+  }
+}
+@media (min-width: 1300px) {
+  .hero-section {
+    padding: 40rem 10rem;
+  }
+}
