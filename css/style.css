@@ -82,8 +82,11 @@ button:hover {
   height: 100dvh;
   width: 100%;
   background-image: url("/Resturant-app/assets/bg.jpeg");
+  /* background-repeat: no-repeat; */
+  background-size: cover;
 }
 .header {
+  width: 100vw;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -91,6 +94,9 @@ button:hover {
   color: var(--white--clr);
   padding: 0px var(--space-3xl);
   height: 65px;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
 }
 .logo {
   display: flex;
@@ -138,6 +144,7 @@ button:hover {
   color: var(--brown-clr);
 }
 .hero-section {
+  padding-top: var(--space-5xl);
   color: var(--white--clr);
   flex-direction: column;
   height: 45rem;
@@ -145,10 +152,11 @@ button:hover {
   align-items: flex-start;
   justify-content: center;
   margin-left: var(--space-5xl);
+  
 }
 .hero-section .heading {
   font-family: var(--font-playfair);
-  width: clamp(40%, 5vw, 90%);
+  width: clamp(50%, 5vw, 50%);
   font-size: clamp(var(--fs-2xl), 5vw, var(--fs-4xl));
   text-transform: capitalize;
   line-height: var(--lh-Headings);
@@ -300,6 +308,17 @@ button:hover {
   padding: var(--space-xl) var(--space-5xl);
   background-color: var(--primary-clr);
   color: var(--white--clr);
+}
+.chief-name{
+  font-size: var(--fs-xl);
+  color: var(--brown-clr);
+  font-weight: var(--fw-Bold);
+  padding: var(--space-lg) 0px;
+  transform: rotate(-2deg);
+  -webkit-transform: rotate(-2deg);
+  -moz-transform: rotate(-2deg);
+  -ms-transform: rotate(-2deg);
+  -o-transform: rotate(-2deg);
 }
 .footer-heading {
   font-size: var(--fs-xl);

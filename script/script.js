@@ -37,5 +37,5 @@ const cradResult = (function () {
     crdsContainer.classList.add("crdsContainer");
     cards.appendChild(crdsContainer);
   });
-  
+
 })();
