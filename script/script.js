@@ -37,5 +37,12 @@ const cradResult = (function () {
     crdsContainer.classList.add("crdsContainer");
     cards.appendChild(crdsContainer);
   });
-
+  const iconArrow = document.querySelector(".icon-arrow");
+  iconArrow.setAttribute("src","/Resturant-app/icons/arrow (1).png")
+  
+  const iconImg = document.querySelectorAll(".icon-img");
+  iconImg[0].setAttribute("src","/Resturant-app/icons/instagram.png")
+  iconImg[1].setAttribute("src","/Resturant-app/icons/communication.png")
+  iconImg[2].setAttribute("src","/Resturant-app/icons/linkedin.png")
+  
 })();
